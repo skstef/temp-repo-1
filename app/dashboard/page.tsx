@@ -16,7 +16,12 @@ export default function Dashboard() {
     }
   }, [isAuthenticated, isSessionLoading, router]);
 
-  if (isSessionLoading) return <div className="container">Loading...</div>;
+  if (isSessionLoading)
+    return (
+      <div className="container">
+        <div className="card">Loading...</div>
+      </div>
+    );
   if (!isAuthenticated) return null;
 
   return (

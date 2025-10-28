@@ -23,7 +23,7 @@ export default function Home() {
 
   return (
     <div className="container">
-      <h1>Descope Widget PoC</h1>
+      <h1>Descope Widget Example</h1>
 
       {isAuthenticated ? (
         <div className="card">
